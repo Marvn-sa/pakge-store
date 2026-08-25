@@ -1,0 +1,1018 @@
+{
+  "name": {
+    "ar": "بكج",
+    "en": "Pakge"
+  },
+  "repository": "https://github.com/Marvn-sa/pakge-theme",
+  "author_email": "care.pakge@gmail.com",
+  "features": [
+    "mega-menu",
+    "color",
+    "breadcrumb",
+    "unite-cards-height",
+    "menu-images",
+    "filters"
+  ],
+  "settings": [
+    {
+      "type": "static",
+      "format": "title",
+      "id": "pk_identity_title",
+      "value": "<div style='background-color:#0D0F12;color:#ffffff;padding:10px 15px;font-size:16px;font-weight:700;margin:24px 0 16px;border-radius:8px'>هوية بكج ستور</div>",
+      "variant": "h6"
+    },
+    {
+      "type": "static",
+      "format": "description",
+      "id": "pk_identity_note",
+      "value": "<div style='background:#F8F9F7;border:1px solid #E8E8EB;padding:12px 14px;border-radius:8px'>الهوية الافتراضية: Readex Pro مع ألوان بكج ستور المعتمدة. يمكن تعديل الألوان الأساسية فقط.</div>"
+    },
+    {
+      "id": "brand_accent",
+      "type": "string",
+      "format": "color",
+      "label": "لون التمييز",
+      "icon": "sicon-toggle-off",
+      "value": "#A3FF12",
+      "required": false
+    },
+    {
+      "id": "surface_color",
+      "type": "string",
+      "format": "color",
+      "label": "لون خلفية الصفحات",
+      "icon": "sicon-toggle-off",
+      "value": "#F8F9F7",
+      "required": false
+    },
+    {
+      "id": "ink_color",
+      "type": "string",
+      "format": "color",
+      "label": "لون النص الرئيسي",
+      "icon": "sicon-toggle-off",
+      "value": "#0D0F12",
+      "required": false
+    },
+    {
+      "type": "static",
+      "id": "pk_header_line",
+      "format": "line"
+    },
+    {
+      "type": "static",
+      "format": "title",
+      "id": "pk_header_title",
+      "value": "<div style='background-color:#0D0F12;color:#ffffff;padding:10px 15px;font-size:16px;font-weight:700;margin:24px 0 16px;border-radius:8px'>الهيدر والتنقل</div>",
+      "variant": "h6"
+    },
+    {
+      "type": "boolean",
+      "icon": "sicon-toggle-off",
+      "label": "تثبيت الهيدر عند التمرير",
+      "id": "header_is_sticky",
+      "format": "switch",
+      "required": false,
+      "value": true,
+      "selected": true
+    },
+    {
+      "type": "boolean",
+      "icon": "sicon-toggle-off",
+      "label": "إظهار شريط إعلان علوي",
+      "id": "announcement_enabled",
+      "format": "switch",
+      "required": false,
+      "value": false,
+      "selected": false
+    },
+    {
+      "type": "string",
+      "icon": "sicon-format-text-alt",
+      "label": "نص الإعلان",
+      "multilanguage": true,
+      "id": "announcement_text",
+      "format": "text",
+      "required": false,
+      "maxLength": 100,
+      "minLength": 0
+    },
+    {
+      "type": "string",
+      "icon": "sicon-typography",
+      "label": "رابط الإعلان",
+      "id": "announcement_link",
+      "format": "url",
+      "required": false,
+      "maxLength": 500,
+      "minLength": 0,
+      "value": ""
+    },
+    {
+      "type": "static",
+      "id": "pk_product_line",
+      "format": "line"
+    },
+    {
+      "type": "static",
+      "format": "title",
+      "id": "pk_product_title",
+      "value": "<div style='background-color:#0D0F12;color:#ffffff;padding:10px 15px;font-size:16px;font-weight:700;margin:24px 0 16px;border-radius:8px'>صفحة المنتج والتحويل</div>",
+      "variant": "h6"
+    },
+    {
+      "type": "boolean",
+      "icon": "sicon-toggle-off",
+      "label": "إظهار مسار التنقل في صفحة المنتج",
+      "id": "product_show_breadcrumbs",
+      "format": "switch",
+      "required": false,
+      "value": true,
+      "selected": true
+    },
+    {
+      "type": "boolean",
+      "icon": "sicon-toggle-off",
+      "label": "إظهار مسار التنقل في صفحات المنتجات",
+      "id": "product_index_show_breadcrumbs",
+      "format": "switch",
+      "required": false,
+      "value": true,
+      "selected": true
+    },
+    {
+      "type": "boolean",
+      "icon": "sicon-toggle-off",
+      "label": "تثبيت منطقة الشراء أسفل شاشة الجوال",
+      "id": "sticky_add_to_cart",
+      "format": "switch",
+      "required": false,
+      "value": true,
+      "selected": true
+    },
+    {
+      "type": "boolean",
+      "icon": "sicon-toggle-off",
+      "label": "إظهار إشعار الإضافة للسلة",
+      "id": "enable_add_product_toast",
+      "format": "switch",
+      "required": false,
+      "value": true,
+      "selected": true
+    },
+    {
+      "type": "boolean",
+      "icon": "sicon-toggle-off",
+      "label": "إظهار التقييم الحقيقي في بطاقة المنتج عند توفره",
+      "id": "product_card_show_rating",
+      "format": "switch",
+      "required": false,
+      "value": true,
+      "selected": true
+    },
+    {
+      "id": "product_image_fit",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "طريقة عرض صورة المنتج",
+      "icon": "sicon-list",
+      "source": "Manual",
+      "required": true,
+      "selected": [
+        {
+          "label": "إظهار الصورة كاملة (Contain)",
+          "value": "contain",
+          "key": "pk-fit-contain"
+        }
+      ],
+      "options": [
+        {
+          "label": "إظهار الصورة كاملة (Contain)",
+          "value": "contain",
+          "key": "pk-fit-contain"
+        },
+        {
+          "label": "تغطية المساحة (Cover)",
+          "value": "cover",
+          "key": "pk-fit-cover"
+        }
+      ]
+    },
+    {
+      "type": "static",
+      "id": "pk_product_faq_line",
+      "format": "line"
+    },
+    {
+      "type": "static",
+      "format": "title",
+      "id": "pk_product_faq_title",
+      "value": "<div style='background-color:#0D0F12;color:#ffffff;padding:10px 15px;font-size:16px;font-weight:700;margin:24px 0 16px;border-radius:8px'>FAQ المنتجات — لكل منتج</div>",
+      "variant": "h6"
+    },
+    {
+      "type": "static",
+      "format": "description",
+      "id": "pk_product_faq_note",
+      "value": "<div style='background:#eff8ff;border:1px solid #bfdbfe;padding:12px 14px;border-radius:8px;color:#1d4ed8'>أضف سؤالًا، اختر المنتج المرتبط به، ثم اكتب الإجابة. يعرض الثيم فقط الأسئلة المطابقة للمنتج المفتوح.</div>"
+    },
+    {
+      "type": "boolean",
+      "icon": "sicon-toggle-off",
+      "label": "تفعيل FAQ داخل صفحات المنتجات",
+      "id": "enable_product_faq",
+      "format": "switch",
+      "required": false,
+      "value": true,
+      "selected": true
+    },
+    {
+      "type": "string",
+      "icon": "sicon-format-text-alt",
+      "label": "عنوان قسم FAQ في صفحة المنتج",
+      "multilanguage": true,
+      "id": "product_faq_heading",
+      "format": "text",
+      "required": false,
+      "maxLength": 90,
+      "minLength": 0
+    },
+    {
+      "id": "product_faqs",
+      "type": "collection",
+      "format": "collection",
+      "label": "أسئلة المنتجات",
+      "item_label": "سؤال منتج",
+      "required": false,
+      "minLength": 0,
+      "maxLength": 100,
+      "value": [],
+      "fields": [
+        {
+          "id": "product_faqs.product",
+          "type": "items",
+          "format": "dropdown-list",
+          "label": "المنتج",
+          "icon": "sicon-shopping-bag",
+          "source": "products",
+          "options": [],
+          "selected": [],
+          "required": true,
+          "multichoice": false,
+          "searchable": true
+        },
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "السؤال",
+          "multilanguage": true,
+          "id": "product_faqs.question",
+          "format": "text",
+          "required": true,
+          "maxLength": 140,
+          "minLength": 0
+        },
+        {
+          "type": "string",
+          "icon": "sicon-typography",
+          "label": "الإجابة",
+          "multilanguage": true,
+          "id": "product_faqs.answer",
+          "format": "textarea",
+          "required": true,
+          "maxLength": 700,
+          "minLength": 0
+        },
+        {
+          "id": "product_faqs.active",
+          "type": "boolean",
+          "icon": "sicon-toggle-off",
+          "label": "إظهار السؤال",
+          "format": "switch",
+          "required": false,
+          "value": true,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "type": "static",
+      "id": "pk_footer_line",
+      "format": "line"
+    },
+    {
+      "type": "static",
+      "format": "title",
+      "id": "pk_footer_title",
+      "value": "<div style='background-color:#0D0F12;color:#ffffff;padding:10px 15px;font-size:16px;font-weight:700;margin:24px 0 16px;border-radius:8px'>الفوتر</div>",
+      "variant": "h6"
+    },
+    {
+      "type": "boolean",
+      "icon": "sicon-toggle-off",
+      "label": "إظهار بيانات التواصل المتوفرة في سلة",
+      "id": "footer_show_contact",
+      "format": "switch",
+      "required": false,
+      "value": true,
+      "selected": true
+    },
+    {
+      "type": "boolean",
+      "icon": "sicon-toggle-off",
+      "label": "إظهار حسابات التواصل المسجلة في سلة",
+      "id": "footer_show_social",
+      "format": "switch",
+      "required": false,
+      "value": true,
+      "selected": true
+    },
+    {
+      "type": "string",
+      "icon": "sicon-typography",
+      "label": "نبذة الفوتر الاختيارية",
+      "multilanguage": true,
+      "id": "footer_intro",
+      "format": "textarea",
+      "required": false,
+      "maxLength": 220,
+      "minLength": 0
+    }
+  ],
+  "components": [
+    {
+      "key": "1dce4c40-65cf-4a2e-945f-fd70960e4eb1",
+      "title": "واجهة بكج الرئيسية",
+      "icon": "sicon-image-carousel",
+      "path": "home.pakge-hero",
+      "fields": [
+        {
+          "type": "static",
+          "format": "description",
+          "id": "hero_note",
+          "value": "<div style='background:#eff8ff;border:1px solid #bfdbfe;border-radius:8px;padding:10px 14px;color:#1d4ed8'>استخدم صور المنتجات أو الحملات الأصلية فقط. الصورة اختيارية.</div>"
+        },
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "النص التمهيدي",
+          "multilanguage": true,
+          "id": "eyebrow",
+          "format": "text",
+          "required": false,
+          "maxLength": 60,
+          "minLength": 0
+        },
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "العنوان الرئيسي",
+          "multilanguage": true,
+          "id": "title",
+          "format": "text",
+          "required": true,
+          "maxLength": 100,
+          "minLength": 0
+        },
+        {
+          "type": "string",
+          "icon": "sicon-typography",
+          "label": "الوصف",
+          "multilanguage": true,
+          "id": "description",
+          "format": "textarea",
+          "required": false,
+          "maxLength": 240,
+          "minLength": 0
+        },
+        {
+          "type": "string",
+          "icon": "sicon-typography",
+          "label": "صورة الديسكتوب",
+          "id": "image",
+          "format": "image",
+          "required": false,
+          "maxLength": 1000,
+          "minLength": 0
+        },
+        {
+          "type": "string",
+          "icon": "sicon-typography",
+          "label": "صورة الجوال",
+          "id": "mobile_image",
+          "format": "image",
+          "required": false,
+          "maxLength": 1000,
+          "minLength": 0
+        },
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "نص الزر الرئيسي",
+          "multilanguage": true,
+          "id": "primary_text",
+          "format": "text",
+          "required": false,
+          "maxLength": 40,
+          "minLength": 0
+        },
+        {
+          "type": "items",
+          "icon": "sicon-link",
+          "label": "رابط الزر الرئيسي",
+          "id": "primary_link",
+          "value": null,
+          "required": false,
+          "format": "variable-list",
+          "searchable": true,
+          "source": "custom",
+          "sources": [
+            {
+              "label": "منتج",
+              "key": "products",
+              "value": "products"
+            },
+            {
+              "label": "تصنيف",
+              "key": "categories",
+              "value": "categories"
+            },
+            {
+              "label": "ماركة تجارية",
+              "key": "brands",
+              "value": "brands"
+            },
+            {
+              "label": "صفحة تعريفية",
+              "key": "pages",
+              "value": "pages"
+            },
+            {
+              "label": "مقال",
+              "key": "blog_articles",
+              "value": "blog_articles"
+            },
+            {
+              "label": "تصنيف مدونة",
+              "key": "blog_categories",
+              "value": "blog_categories"
+            },
+            {
+              "label": "صفحة التخفيضات",
+              "key": "offers_link",
+              "value": "offers_link"
+            },
+            {
+              "label": "صفحة الماركات",
+              "key": "brands_link",
+              "value": "brands_link"
+            },
+            {
+              "label": "المدونة",
+              "key": "blog_link",
+              "value": "blog_link"
+            },
+            {
+              "label": "رابط خارجي",
+              "key": "custom",
+              "value": "custom"
+            }
+          ]
+        },
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "نص الزر الثانوي",
+          "multilanguage": true,
+          "id": "secondary_text",
+          "format": "text",
+          "required": false,
+          "maxLength": 40,
+          "minLength": 0
+        },
+        {
+          "type": "items",
+          "icon": "sicon-link",
+          "label": "رابط الزر الثانوي",
+          "id": "secondary_link",
+          "value": null,
+          "required": false,
+          "format": "variable-list",
+          "searchable": true,
+          "source": "custom",
+          "sources": [
+            {
+              "label": "منتج",
+              "key": "products",
+              "value": "products"
+            },
+            {
+              "label": "تصنيف",
+              "key": "categories",
+              "value": "categories"
+            },
+            {
+              "label": "ماركة تجارية",
+              "key": "brands",
+              "value": "brands"
+            },
+            {
+              "label": "صفحة تعريفية",
+              "key": "pages",
+              "value": "pages"
+            },
+            {
+              "label": "مقال",
+              "key": "blog_articles",
+              "value": "blog_articles"
+            },
+            {
+              "label": "تصنيف مدونة",
+              "key": "blog_categories",
+              "value": "blog_categories"
+            },
+            {
+              "label": "صفحة التخفيضات",
+              "key": "offers_link",
+              "value": "offers_link"
+            },
+            {
+              "label": "صفحة الماركات",
+              "key": "brands_link",
+              "value": "brands_link"
+            },
+            {
+              "label": "المدونة",
+              "key": "blog_link",
+              "value": "blog_link"
+            },
+            {
+              "label": "رابط خارجي",
+              "key": "custom",
+              "value": "custom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "66f489f5-1134-4691-aeb0-7a34b83b81fb",
+      "title": "عوالم بكج ستور",
+      "icon": "sicon-layout-grid-rearrange",
+      "path": "home.pakge-worlds",
+      "fields": [
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "العنوان",
+          "multilanguage": true,
+          "id": "title",
+          "format": "text",
+          "required": true,
+          "maxLength": 80,
+          "minLength": 0
+        },
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "النص المساعد",
+          "multilanguage": true,
+          "id": "subtitle",
+          "format": "text",
+          "required": false,
+          "maxLength": 140,
+          "minLength": 0
+        },
+        {
+          "id": "categories",
+          "type": "items",
+          "format": "dropdown-list",
+          "label": "حدد التصنيفات",
+          "icon": "sicon-keyboard_arrow_down",
+          "source": "categories",
+          "options": [],
+          "selected": [],
+          "multichoice": true,
+          "searchable": true,
+          "required": true,
+          "minLength": 1,
+          "maxLength": 6
+        },
+        {
+          "type": "boolean",
+          "icon": "sicon-toggle-off",
+          "label": "إظهار صور التصنيفات عند توفرها",
+          "id": "show_images",
+          "format": "switch",
+          "required": false,
+          "value": true,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "key": "795fb789-c80a-4149-9c1a-5fa0c04dc3be",
+      "title": "مجموعة منتجات بكج",
+      "icon": "sicon-shopping-bag2",
+      "path": "home.pakge-products",
+      "fields": [
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "العنوان الرئيسي",
+          "multilanguage": true,
+          "id": "title",
+          "format": "text",
+          "required": true,
+          "maxLength": 90,
+          "minLength": 0
+        },
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "النص المساعد",
+          "multilanguage": true,
+          "id": "subtitle",
+          "format": "text",
+          "required": false,
+          "maxLength": 160,
+          "minLength": 0
+        },
+        {
+          "id": "products",
+          "type": "items",
+          "icon": "sicon-keyboard_arrow_down",
+          "label": "المنتجات",
+          "format": "dropdown-list",
+          "selected": [],
+          "options": [],
+          "required": true,
+          "multichoice": true,
+          "source": "products",
+          "searchable": true,
+          "maxLength": 12,
+          "minLength": 1,
+          "value": []
+        },
+        {
+          "type": "items",
+          "icon": "sicon-link",
+          "label": "رابط عرض الكل",
+          "id": "display_all_url",
+          "value": null,
+          "required": false,
+          "format": "variable-list",
+          "searchable": true,
+          "source": "custom",
+          "sources": [
+            {
+              "label": "منتج",
+              "key": "products",
+              "value": "products"
+            },
+            {
+              "label": "تصنيف",
+              "key": "categories",
+              "value": "categories"
+            },
+            {
+              "label": "ماركة تجارية",
+              "key": "brands",
+              "value": "brands"
+            },
+            {
+              "label": "صفحة تعريفية",
+              "key": "pages",
+              "value": "pages"
+            },
+            {
+              "label": "مقال",
+              "key": "blog_articles",
+              "value": "blog_articles"
+            },
+            {
+              "label": "تصنيف مدونة",
+              "key": "blog_categories",
+              "value": "blog_categories"
+            },
+            {
+              "label": "صفحة التخفيضات",
+              "key": "offers_link",
+              "value": "offers_link"
+            },
+            {
+              "label": "صفحة الماركات",
+              "key": "brands_link",
+              "value": "brands_link"
+            },
+            {
+              "label": "المدونة",
+              "key": "blog_link",
+              "value": "blog_link"
+            },
+            {
+              "label": "رابط خارجي",
+              "key": "custom",
+              "value": "custom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "0cdb080e-27c4-45f6-a28d-9ab5aa98e647",
+      "title": "عناصر الثقة",
+      "icon": "sicon-special-check",
+      "path": "home.pakge-trust",
+      "fields": [
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "العنوان",
+          "multilanguage": true,
+          "id": "title",
+          "format": "text",
+          "required": false,
+          "maxLength": 90,
+          "minLength": 0
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "label": "العناصر",
+          "item_label": "عنصر",
+          "required": true,
+          "minLength": 2,
+          "maxLength": 4,
+          "value": [],
+          "fields": [
+            {
+              "type": "string",
+              "icon": "sicon-typography",
+              "label": "الأيقونة",
+              "id": "items.icon",
+              "format": "icon",
+              "required": false,
+              "maxLength": 100,
+              "minLength": 0,
+              "value": "sicon-special-check"
+            },
+            {
+              "type": "string",
+              "icon": "sicon-format-text-alt",
+              "label": "العنوان",
+              "multilanguage": true,
+              "id": "items.title",
+              "format": "text",
+              "required": true,
+              "maxLength": 60,
+              "minLength": 0
+            },
+            {
+              "type": "string",
+              "icon": "sicon-typography",
+              "label": "الوصف",
+              "multilanguage": true,
+              "id": "items.text",
+              "format": "textarea",
+              "required": true,
+              "maxLength": 180,
+              "minLength": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "9fc5f08e-e024-47c0-a5d9-21cb2561f7ea",
+      "title": "بنر ترويجي بكج",
+      "icon": "sicon-image1",
+      "path": "home.pakge-banner",
+      "fields": [
+        {
+          "type": "string",
+          "icon": "sicon-typography",
+          "label": "صورة الديسكتوب",
+          "id": "image",
+          "format": "image",
+          "required": true,
+          "maxLength": 1000,
+          "minLength": 0
+        },
+        {
+          "type": "string",
+          "icon": "sicon-typography",
+          "label": "صورة الجوال",
+          "id": "mobile_image",
+          "format": "image",
+          "required": false,
+          "maxLength": 1000,
+          "minLength": 0
+        },
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "وصف الصورة ALT",
+          "multilanguage": true,
+          "id": "alt",
+          "format": "text",
+          "required": false,
+          "maxLength": 160,
+          "minLength": 0
+        },
+        {
+          "type": "items",
+          "icon": "sicon-link",
+          "label": "الرابط",
+          "id": "url",
+          "value": null,
+          "required": false,
+          "format": "variable-list",
+          "searchable": true,
+          "source": "custom",
+          "sources": [
+            {
+              "label": "منتج",
+              "key": "products",
+              "value": "products"
+            },
+            {
+              "label": "تصنيف",
+              "key": "categories",
+              "value": "categories"
+            },
+            {
+              "label": "ماركة تجارية",
+              "key": "brands",
+              "value": "brands"
+            },
+            {
+              "label": "صفحة تعريفية",
+              "key": "pages",
+              "value": "pages"
+            },
+            {
+              "label": "مقال",
+              "key": "blog_articles",
+              "value": "blog_articles"
+            },
+            {
+              "label": "تصنيف مدونة",
+              "key": "blog_categories",
+              "value": "blog_categories"
+            },
+            {
+              "label": "صفحة التخفيضات",
+              "key": "offers_link",
+              "value": "offers_link"
+            },
+            {
+              "label": "صفحة الماركات",
+              "key": "brands_link",
+              "value": "brands_link"
+            },
+            {
+              "label": "المدونة",
+              "key": "blog_link",
+              "value": "blog_link"
+            },
+            {
+              "label": "رابط خارجي",
+              "key": "custom",
+              "value": "custom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "a4f99370-b385-4b82-8d12-f0ed95a47bb5",
+      "title": "أسئلة شراء شائعة",
+      "icon": "sicon-help",
+      "path": "home.pakge-faq",
+      "fields": [
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "العنوان",
+          "multilanguage": true,
+          "id": "title",
+          "format": "text",
+          "required": true,
+          "maxLength": 90,
+          "minLength": 0
+        },
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "النص المساعد",
+          "multilanguage": true,
+          "id": "subtitle",
+          "format": "text",
+          "required": false,
+          "maxLength": 140,
+          "minLength": 0
+        },
+        {
+          "id": "faqs",
+          "type": "collection",
+          "format": "collection",
+          "label": "الأسئلة",
+          "item_label": "سؤال",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 10,
+          "value": [],
+          "fields": [
+            {
+              "type": "string",
+              "icon": "sicon-format-text-alt",
+              "label": "السؤال",
+              "multilanguage": true,
+              "id": "faqs.question",
+              "format": "text",
+              "required": true,
+              "maxLength": 140,
+              "minLength": 0
+            },
+            {
+              "type": "string",
+              "icon": "sicon-typography",
+              "label": "الإجابة",
+              "multilanguage": true,
+              "id": "faqs.answer",
+              "format": "textarea",
+              "required": true,
+              "maxLength": 500,
+              "minLength": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "b4c50ec6-1ac7-4cfd-9193-b5ac2c07ed72",
+      "title": "تقييمات العملاء الحقيقية",
+      "icon": "sicon-star",
+      "path": "home.pakge-reviews",
+      "fields": [
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "العنوان",
+          "multilanguage": true,
+          "id": "title",
+          "format": "text",
+          "required": false,
+          "maxLength": 90,
+          "minLength": 0
+        },
+        {
+          "type": "string",
+          "icon": "sicon-format-text-alt",
+          "label": "النص المساعد",
+          "multilanguage": true,
+          "id": "subtitle",
+          "format": "text",
+          "required": false,
+          "maxLength": 160,
+          "minLength": 0
+        },
+        {
+          "id": "limit",
+          "type": "items",
+          "format": "dropdown-list",
+          "label": "عدد التقييمات",
+          "icon": "sicon-list",
+          "source": "Manual",
+          "required": true,
+          "selected": [
+            {
+              "label": "6",
+              "value": "6",
+              "key": "pk-reviews-6"
+            }
+          ],
+          "options": [
+            {
+              "label": "3",
+              "value": "3",
+              "key": "pk-reviews-3"
+            },
+            {
+              "label": "6",
+              "value": "6",
+              "key": "pk-reviews-6"
+            },
+            {
+              "label": "9",
+              "value": "9",
+              "key": "pk-reviews-9"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
